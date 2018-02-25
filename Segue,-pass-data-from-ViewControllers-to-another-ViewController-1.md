@@ -6,10 +6,11 @@ import UIKit
 
      class ViewController: UIViewController {
  
-  @IBOutlet weak var textField: UITextField!
+     @IBOutlet weak var textField: UITextField!
   
   
   override func viewDidLoad() {
+
     super.viewDidLoad()
     
   }
@@ -28,14 +29,15 @@ import UIKit
     class SecondViewController: UIViewController {
   
  
-  @IBOutlet weak var previewLabel: UILabel!
+     @IBOutlet weak var previewLabel: UILabel!
   
-  var labelText: String!
+     var labelText: String!
   
-  override func viewDidLoad() {
+    override func viewDidLoad() {
+
     super.viewDidLoad()
     
-  previewLabel.text = labelText
+    previewLabel.text = labelText
     
   }
 }

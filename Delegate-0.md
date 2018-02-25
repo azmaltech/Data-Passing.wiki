@@ -3,7 +3,7 @@
 import UIKit
 
 
-class ReceivingVC: UIViewController, DataSentDelegate {
+    class ReceivingVC: UIViewController, DataSentDelegate {
     
     @IBOutlet weak var receivingLabel: UILabel!
     
@@ -35,12 +35,13 @@ class ReceivingVC: UIViewController, DataSentDelegate {
 }
 
 
-protocol DataSentDelegate {
+  protocol DataSentDelegate {
+
     func userDidEnterData(data: String)
 }
 
 
-class SendingVC: UIViewController {
+   class SendingVC: UIViewController {
     
     @IBOutlet weak var dataEntryTextField: UITextField!
     

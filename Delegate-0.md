@@ -35,13 +35,13 @@ import UIKit
 }
 
 
-  protocol DataSentDelegate {
+     protocol DataSentDelegate {
 
     func userDidEnterData(data: String)
 }
 
 
-   class SendingVC: UIViewController {
+      class SendingVC: UIViewController {
     
     @IBOutlet weak var dataEntryTextField: UITextField!
     

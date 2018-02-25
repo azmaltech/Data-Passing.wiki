@@ -6,20 +6,20 @@ import UIKit
 
      class ViewController: UIViewController {
  
-  @IBOutlet weak var textHere: UITextField!
+     @IBOutlet weak var textHere: UITextField!
   
-  var saveText: String!
+     var saveText: String!
   
-  @IBAction func nextButton(_ sender: AnyObject) {
+     @IBAction func nextButton(_ sender: AnyObject) {
     
     saveText = textHere.text!
     self.performSegue(withIdentifier: "showSegue", sender: nil)
     
     }
   
-  override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
+    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
     
-    if segue.identifier == "showSegue" {
+     if segue.identifier == "showSegue" {
 
       let destination = segue.destination as! SecondViewController
       

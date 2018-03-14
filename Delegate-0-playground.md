@@ -1,24 +1,24 @@
 
 
-import UIKit
+    import UIKit
 
-protocol FirstVCDelegate{
+    protocol FirstVCDelegate{
     
-    func passData(data: String)
-}
+        func passData(data: String)
+    }
 
-class FirstVC{
-    var delegate: FirstVCDelegate?
-}
+    class FirstVC{
+        var delegate: FirstVCDelegate?
+    }
 
-class SecondVC: FirstVCDelegate{
+    class SecondVC: FirstVCDelegate{
     
-    func passData(data: String) {
+        func passData(data: String) {
         
        print("he said - \(data)")
     }
  
-}
+    }
 
 
 let firstVC = FirstVC()

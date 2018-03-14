@@ -21,8 +21,8 @@
     }
 
 
-let firstVC = FirstVC()
-let secondVC = SecondVC()
+    let firstVC = FirstVC()
+    let secondVC = SecondVC()
 
-firstVC.delegate = secondVC
-firstVC.delegate?.passData(data: "ios developer")
+    firstVC.delegate = secondVC
+    firstVC.delegate?.passData(data: "ios developer")

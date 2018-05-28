@@ -1,9 +1,9 @@
 
-import UIKit
+    import UIKit
 
-// note: data will be pass after user reaching SecondClass
+    // note: data will be pass after user reaching SecondClass
 
-// data pass from SecondClass to FirstClass by Delegate
+    // data pass from SecondClass to FirstClass by Delegate
 
 
 
@@ -20,7 +20,7 @@ import UIKit
        
         self.view.backgroundColor = .lightGray
         
-    }
+        }
 
      }
 
@@ -42,9 +42,9 @@ import UIKit
         let firstViewCon = FirstViewController()
         secondViewCon.delegate = firstViewCon
         secondViewCon.delegate?.secondViewConData(data: "friend list test")
-    }
+        }
     
-   }
+       }
 
 
 
